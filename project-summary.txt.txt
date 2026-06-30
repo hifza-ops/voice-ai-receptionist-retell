@@ -1,0 +1,21 @@
+Project: AI Voice Receptionist
+
+Built Using:
+- Retell AI
+
+Features:
+- FAQ handling
+- Appointment assistance
+- Call transfer
+- End call
+
+Skills:
+- Prompt Engineering
+- Voice AI
+- Conversational AI
+- AI Agents
+
+Future Improvements:
+- Google Calendar Integration
+- n8n Automation
+- SMS Notifications
